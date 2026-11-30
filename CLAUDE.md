@@ -4,7 +4,15 @@ This is the GTM Context OS for SeamlessHR (seamlesshr.com). It holds the context
 
 ## Company
 - SeamlessHR (corporate brand Seamless Technologies since July 2026): all-in-one, Africa-built HR and payroll platform for medium and large organisations across Nigeria, Kenya, Ghana and Uganda, with payroll financing (Nigeria and Kenya) and an AI layer, Samira. Sources: [context/docs/research/company.md](context/docs/research/company.md), [voice.md](context/docs/research/voice.md).
-- ICP and personas: [context/icp/icp.md](context/icp/icp.md), [context/icp/personas.md](context/icp/personas.md). Built only from `context/docs/research/`.
+### Files produced so far
+Every context/output file created to date (keep this list current):
+- `context/docs/research/` — [company.md](context/docs/research/company.md), [customers.md](context/docs/research/customers.md), [competitors.md](context/docs/research/competitors.md), [market.md](context/docs/research/market.md), [signals.md](context/docs/research/signals.md), [voice.md](context/docs/research/voice.md)
+- `context/icp/` — [icp.md](context/icp/icp.md), [personas.md](context/icp/personas.md), [signal-matrix.md](context/icp/signal-matrix.md)
+- `context/positioning/` — [value-proposition.md](context/positioning/value-proposition.md), [positioning.md](context/positioning/positioning.md), [competitors.md](context/positioning/competitors.md)
+- `context/messaging/` — [messaging.md](context/messaging/messaging.md)
+- `context/brand-kit/` — [brand.md](context/brand-kit/brand.md)
+- `context/docs/` — [gtm-system.md](context/docs/gtm-system.md), [case-studies.md](context/docs/case-studies.md)
+- `output/campaigns/hiring-hr/` — workflow-spec.md (in progress, not yet saved)
 
 ## How this folder works
 - `context/icp/` — ideal customer profile definitions. Read when targeting or qualifying accounts.
