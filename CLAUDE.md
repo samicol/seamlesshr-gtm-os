@@ -3,7 +3,8 @@
 This is the GTM Context OS for SeamlessHR (seamlesshr.com). It holds the context, research, and working files behind SeamlessHR's go-to-market work.
 
 ## Company
-- SeamlessHR: (one line to fill in after research)
+- SeamlessHR (corporate brand Seamless Technologies since July 2026): all-in-one, Africa-built HR and payroll platform for medium and large organisations across Nigeria, Kenya, Ghana and Uganda, with payroll financing (Nigeria and Kenya) and an AI layer, Samira. Sources: [context/docs/research/company.md](context/docs/research/company.md), [voice.md](context/docs/research/voice.md).
+- ICP and personas: [context/icp/icp.md](context/icp/icp.md), [context/icp/personas.md](context/icp/personas.md). Built only from `context/docs/research/`.
 
 ## How this folder works
 - `context/icp/` — ideal customer profile definitions. Read when targeting or qualifying accounts.
