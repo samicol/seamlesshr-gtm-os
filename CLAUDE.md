@@ -12,6 +12,7 @@ Every context/output file created to date (keep this list current):
 - `context/messaging/` — [messaging.md](context/messaging/messaging.md)
 - `context/brand-kit/` — [brand.md](context/brand-kit/brand.md)
 - `context/docs/` — [gtm-system.md](context/docs/gtm-system.md), [case-studies.md](context/docs/case-studies.md)
+- `output/campaigns/` — [campaign-strategy.md](output/campaigns/campaign-strategy.md)
 - `output/campaigns/hiring-hr/` — workflow-spec.md (in progress, not yet saved)
 
 ## How this folder works
