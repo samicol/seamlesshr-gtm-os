@@ -26,5 +26,33 @@ This is the GTM Context OS for SeamlessHR (seamlesshr.com). It holds the context
 - Ask before sending or publishing anything.
 - Log every change in this week's work log.
 
+## Skills
+Installed in `.claude/skills/` (from the gtm-starter-kit). Playbooks they draw on live in `knowledge-base/playbooks/`; their scripts live in `tools/`.
+- `signal-matrix` — build ICP/signal matrices: segment buyers, map signals to find and reach them.
+- `campaign-strategy` — generate 15-25+ cold outbound campaign ideas with targeting, value prop and priority.
+- `build-workflow-spec` — turn one campaign idea into an approved workflow spec (the structure step, no copy).
+- `campaign-contract` — write a Clay campaign's build sheet (contract.md) from an approved decision.
+- `design-clay-table-json` — write the portable Clay table JSON blueprint from a contract.
+- `import-clay-table` — import a table JSON into Clay, prove paid columns on sample rows, run within budget.
+- `build-clay` — build, audit, repair or extend a production Clay outbound workbook.
+- `clay-build-plan` — turn a workflow spec into a beginner step-by-step Clay build guide plus flow diagram.
+- `save-clay-schema` — export an approved Clay table to the local registry and prove it re-imports.
+- `prompt-builder` — build or repair a reusable per-row prompt for a Clay AI column or mass pipeline.
+- `campaign-copy` — write/edit outbound copy (cold email + LinkedIn DM) against an approved spec, gated.
+- `campaign-qa` — QA a Clay table or Instantly/PlusVibe campaign against its workflow spec.
+- `calculate-costs` — report a Clay table's real dollar and credit spend by column and row.
+- `workspace-cost-audit` — report a whole Clay workspace's monthly spend, read-only with consistency gates.
+- `export-tables` — export one or more Clay tables to local CSV files.
+- `inbox-placement-test` — run an end-to-end cold-email inbox placement test and score sender pools.
+- `agent-browser` — browser automation: fill forms, click, extract from interactive pages, log in, screenshot.
+- `crawl4ai` — crawl pages or whole sites into clean Markdown or JSON, free and local.
+- `miro-gtm-flowchart` — draw a GTM system as an editable flow chart on a Miro board (needs Miro MCP).
+
 ## Tools
-(empty for now)
+GTM stack I use:
+- Clay — data enrichment and outbound list building.
+- HubSpot — CRM.
+- n8n — workflow automation.
+- Notion — docs and knowledge management.
+
+Local scripts installed in `tools/`: `agent-browser`, `crawl4ai`, `rex` (Clay API/cost tooling).
