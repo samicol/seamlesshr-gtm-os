@@ -1,6 +1,6 @@
 # Hiring HR — Workflow Spec
 
-**Status:** STRUCTURE-APPROVED 2026-11-30 · copy pending
+**Status:** COPY-APPROVED 2026-11-30 (3 emails + 2 LinkedIn DMs)
 
 Lead instance: **S1 — Nigerian regulated financial institutions.** `[ENGINE]` travels to other segments; `[ICP]` is what you swap. Built with build-workflow-spec from `context/icp/` and `context/docs/gtm-system.md`. No em dashes.
 
@@ -69,3 +69,54 @@ Data-must-exist: copy may reference only variables present in that branch.
 
 ## 7. Cadence & channel `[ENGINE]`
 Always-on, run weekly (job-post velocity). Channel: both. Sequence: 3 emails + 2 LinkedIn DMs (empty connect, DM1 question, DM2 context). Follow-up spacing default 3 and 7 days; same subject thread.
+
+## Copy
+
+### Email 1 (signal play) — APPROVED 2026-11-30
+**Subject (spintax):** {your open hr role|the hr role you posted|hiring on the hr side}
+
+**L1 (dynamic, one per cell; exhaustive, no fallback):**
+- systems x 1: Hiring a {{role_title}} usually points to payroll or HR data being kept by hand.
+- systems x 2+: {{open_hr_role_count}} open HR and payroll roles tells me the function is scaling quickly.
+- generalist x 1: A {{role_title}} opening normally means one person ends up carrying the HR admin.
+- generalist x 2+: {{open_hr_role_count}} open HR roles suggests the team is growing to keep pace with the workforce.
+- leadership x 1: Bringing in a {{role_title}} often comes with a brief to tidy up how HR and payroll run.
+- leadership x 2+: {{open_hr_role_count}} open HR roles, one of them a {{role_title}}, signals a real HR build-out.
+
+**L2 (static):** A new hire helps, though they still inherit whatever system the work runs on.
+**L3 value prop (static):** SeamlessHR is one platform for HR and payroll built for African businesses, so the work stays accurate and compliant.
+**L4 social proof (static, matched to NG financial institutions):** Sterling Bank and Wema Bank run their HR and payroll on it.
+**L5 CTA (static):** Worth seeing how they took the manual work out?
+
+**Assembled sample (systems x 1):**
+> {{first_name}},
+> Hiring a {{role_title}} usually points to payroll or HR data being kept by hand.
+> A new hire helps, though they still inherit whatever system the work runs on.
+> SeamlessHR is one platform for HR and payroll built for African businesses, so the work stays accurate and compliant.
+> Sterling Bank and Wema Bank run their HR and payroll on it.
+> Worth seeing how they took the manual work out?
+
+### Email 2 (follow-up, same thread) — APPROVED 2026-11-30
+**Subject:** Re: (same thread as Email 1)
+**Body (static, light spintax):**
+> {{first_name}},
+> One number HR teams {tend to remember|come back to}: AfyaCare cut payroll time by 50% after moving onto SeamlessHR.
+> Most of that goes when payroll still lives in spreadsheets across a growing headcount.
+> {Want the short version of how they got there?|Happy to walk you through how they did it, useful?}
+
+### Email 3 (final touch, same thread) — APPROVED 2026-11-30
+**Subject:** Re: (same thread as Email 1)
+**Body (static, light spintax, break-up + referral):**
+> {{first_name}},
+> {I'll leave it here|This is the last I'll send} so I'm not cluttering your inbox.
+> If HR systems aren't on your plate this quarter, is there someone who owns payroll I should speak to instead?
+
+### LinkedIn — APPROVED 2026-11-30
+**Connection request:** empty (no note).
+**DM 1 (dynamic by role type; exhaustive, no fallback):**
+- systems: Is the {{role_title}} hire about getting payroll off spreadsheets, or something bigger?
+- generalist: Will the {{role_title}} be your first dedicated HR hire, or adding to the team?
+- leadership: Is the {{role_title}} coming in to rebuild HR, or keep things steady?
+
+**DM 2 (static context follow-up):**
+> For context, SeamlessHR runs HR and payroll for banks like Sterling and Wema on one platform. Seemed relevant with the {{role_title}} role.
