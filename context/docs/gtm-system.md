@@ -6,6 +6,8 @@ Principle (workflow-anatomy.md): **signal first, then ICP filter.** We do not bu
 
 Flow: `Context OS → Signal → Find companies → Enrich → ICP fit check → Route by segment → Find people → Find + verify email → Sequence (email + LinkedIn) → Reply handling → CRM → Weekly feedback loop → Context OS`
 
+**Miro board (flow chart):** [SeamlessHR GTM System](https://miro.com/app/board/uXjVEIBFvf8=/)
+
 ---
 
 ## Step 1 — The Context OS (the brain)

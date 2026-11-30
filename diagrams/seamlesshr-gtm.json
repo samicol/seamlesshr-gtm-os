@@ -1,0 +1,41 @@
+{
+  "title": "SeamlessHR: outbound GTM system",
+  "subtitle": "From the Context OS through signals, outreach and the CRM, back to a weekly feedback loop.",
+  "rows": [
+    {"title": "Find and qualify accounts", "direction": "ltr", "columns": ["1A", "1B", "1C", "1D", "1E"]},
+    {"title": "Route and reach", "direction": "rtl", "columns": ["2A", "2B", "2C", "2D"]},
+    {"title": "Convert and learn", "direction": "ltr", "columns": ["3A", "3B", "3C"]}
+  ],
+  "nodes": {
+    "1A": {"kind": "start", "title": "Context OS", "sub": "ICP, personas, offer", "tools": ["claude_code", "github"]},
+    "1B": {"kind": "step", "title": "Buying signals", "sub": ["W1 hiring HR roles", "W2 Tax Act 2025", "W3 new HR leader"], "tools": ["clay", "n8n"]},
+    "1C": {"kind": "step", "title": "Find companies", "sub": "Signal to accounts", "tools": ["clay"]},
+    "1D": {"kind": "step", "title": "Enrich", "sub": "Firmographics and signals", "tools": ["clay"]},
+    "1E": {"kind": "decision", "title": "ICP fit?"},
+    "reject": {"kind": "exit", "title": "Reject, log reason", "below": "1E"},
+    "2A": {"kind": "step", "title": "Route by segment", "sub": "S1 to S4, pick angle", "tools": ["clay"]},
+    "2B": {"kind": "step", "title": "Find people", "sub": "Champion, buyer, influencer", "tools": ["clay"]},
+    "2C": {"kind": "decision", "title": "Email valid?"},
+    "li": {"kind": "exit", "title": "LinkedIn-only track", "below": "2C"},
+    "2D": {"kind": "step", "title": "Sequence", "sub": "3 emails + 2 LinkedIn DMs", "tools": ["plusvibe"]},
+    "3A": {"kind": "step", "title": "Reply handling", "sub": ["Positive to deal", "Objection to AE", "Not now to nurture", "Opt-out suppress"], "tools": ["n8n", "claude"]},
+    "3B": {"kind": "step", "title": "CRM", "sub": "Deals and sourcing signal", "tools": ["hubspot"]},
+    "3C": {"kind": "start", "title": "Weekly loop", "sub": "Results update the Context OS", "tools": ["claude_code", "github"], "align": "bottom"}
+  },
+  "edges": [
+    ["1A", "1B"],
+    ["1B", "1C"],
+    ["1C", "1D"],
+    ["1D", "1E"],
+    ["1E", "2A", "Yes"],
+    ["1E", "reject", "No"],
+    ["2A", "2B"],
+    ["2B", "2C"],
+    ["2C", "2D", "Valid"],
+    ["2C", "li", "No"],
+    ["2D", "3A"],
+    ["3A", "3B"],
+    ["3B", "3C"]
+  ],
+  "loop": {"from": "3C", "to": "1A", "label": "Weekly loop: results update the Context OS"}
+}
